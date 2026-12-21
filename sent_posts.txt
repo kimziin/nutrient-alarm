@@ -198,8 +198,6 @@ mounjaro_301379
 mounjaro_301649
 mounjaro_301989
 mounjaro_302246
-nutrient_144081
-nutrient_144131
 nutrient_144164
 nutrient_144276
 nutrient_144290
@@ -398,3 +396,5 @@ nutrient_159328
 nutrient_159440
 nutrient_159482
 nutrient_159589
+nutrient_159689
+nutrient_159728
