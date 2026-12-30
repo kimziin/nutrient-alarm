@@ -1,12 +1,12 @@
 {
   "targets": {
     "nutrient": {
-      "consecutive_failures": 2,
-      "alerted": false
+      "consecutive_failures": 3,
+      "alerted": true
     },
     "mounjaro": {
-      "consecutive_failures": 2,
-      "alerted": false
+      "consecutive_failures": 3,
+      "alerted": true
     }
   }
 }
